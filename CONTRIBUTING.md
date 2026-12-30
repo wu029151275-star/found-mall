@@ -4,26 +4,43 @@ There are four ways to contribute. Two of them pay.
 
 ## 1. Photograph stores (paid)
 
-The photo fund pays contributors in USDT (BSC) for verified storefront and anchor photos.
+The project fund pays contributors in USDT (BSC) for verified storefront photos.
 
-**Before you shoot:**
+**Open task: centralwOrld, Bangkok, floors 1–7.** 15 USDT for one full floor, or 120 USDT if one person photographs all seven. One person per floor, first come first served.
 
-- Check the mall's task list — stores without photos and unverified anchors pay; duplicates don't.
-- Anchor photos (escalator/elevator exits + the landmark store beside them) pay a premium. They're the skeleton of every cross-floor route.
-- Task bundles (one full floor, all anchors in a zone, first photos of new stores) pay better than single shots.
+**How to sign up and get paid:**
 
-**Photo requirements** (full spec in [data/schema.md](data/schema.md)):
+1. Send a private message on Instagram to [@foundmall.th](https://www.instagram.com/foundmall.th), or on TikTok to the account that posted the recruiting video, with the floor you want, or say you want all seven.
+2. Wait for us to confirm your floor, then start shooting.
+3. Upload the original photos to Google Drive, let anyone with the link view them, and send the link in the same chat.
+4. We check the photos and tell you which stores are missing, if any.
+5. Once the photos pass, send your USDT wallet address on BSC (BEP20) in the same chat. We pay from the project fund, and every payout is public on-chain.
 
-- Sign clearly readable, shot front-on, surroundings visible
-- Your own photo — no Google Maps screenshots, no other people's images, no AI images
-- Location must match the directory (floor/zone); neighbours in frame must make sense
+Never post your wallet address or contact details in a public Issue or comment, on GitHub or under a video. We never ask for a password or a seed phrase, and you never pay anything first.
 
-**Getting paid:**
+**What to photograph on a floor:**
 
-1. Submit photos with the store id and your wallet address (BSC).
-2. A verifier checks against the anti-spam rules (duplicate / unreadable / location mismatch / not yours / farming).
-3. Approved rewards accumulate; withdraw to your wallet. Payouts are on-chain and public.
-4. To appear on the earnings leaderboard with your name and photo, sign a message with your wallet to prove the address is yours.
+- Every storefront, two photos each: the whole sign, front-on and readable; and the store together with its neighbours in the same frame.
+- Escalators and elevators, with the number sign and the store beside them. They are the skeleton of every cross-floor route.
+- Toilets, with the door and the store beside it.
+- The floor sign.
+- Use the original files from your phone, with no editing.
+
+The list of stores on each floor is in the mall's [official directory](https://www.centralworld.co.th/en/directory).
+
+**Photos that don't count:**
+
+- The sign is blurred or unreadable
+- The sign is cut off
+- Heavily tilted, or mostly ceiling or floor
+- Someone is blocking the storefront
+- Images from the internet, other people's photos, or AI images
+- The same store or the same photo sent again
+- The photo doesn't match the floor you signed up for
+
+**To pass:** at least 80% of the stores on the floor, with photos as clear as the examples on the [Thai page](https://wu029151275-star.github.io/found-mall/). If stores are missing, you can go back and add them. You are not disqualified right away.
+
+**Earnings leaderboard:** to appear with your name and photo, sign a message with your wallet to prove the address is yours. It is optional.
 
 Farming (bulk junk, recycled photos) forfeits pending rewards and gets the wallet banned.
 
@@ -36,7 +53,7 @@ The verification pool (30% of donations) pays reviewers who check photo submissi
 1. Open an issue titled `New mall: <name>, <city>` with:
    - Official directory source URL (required — no source, no claim; this prevents name-squatting)
    - Approximate store count and floors
-   - Your BSC wallet address
+   - No wallet address or contact details, please. Send those by private message on Instagram to [@foundmall.th](https://www.instagram.com/foundmall.th) with the link to your issue
 2. First valid claim wins; the public claim list shows pending-verification status.
 3. We build the mall model from the directory; you help verify anchors and first photos on site.
 4. Bounty pays after the model is built and verified.

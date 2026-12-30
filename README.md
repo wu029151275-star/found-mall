@@ -1,12 +1,14 @@
 # Found — Find Any Store in a Mega Mall
 
-**在大型商場找不到店？拍照認店面，跟著地標走。** Found 是一個開源專案：你拍下眼前任何一家店的招牌，系統判斷你在哪裡，再用「看到 X 店右轉、直走約 200 米」這種地標路線帶你到目的地。不靠室內 GPS，不用下載 App。第一個商場是曼谷 centralwOrld（789 家店）。維護地圖的人拍照賺 USDT，基金來自公開捐款，錢放在鏈上多簽錢包，任何人可查。
+**在大型商場找不到店？拍照認店面，跟著地標走。** Found 是一個開源專案：你拍下眼前任何一家店的招牌，系統判斷你在哪裡，再用「看到 X 店右轉、直走約 200 米」這種地標路線帶你到目的地。不靠室內 GPS，不用下載 App。第一個商場是曼谷 centralwOrld（789 家店）。維護地圖的人拍照賺 USDT，專案基金由創辦人先放入 1,000 USDT，也接受公開捐款，錢放在鏈上多簽錢包，任何人可查。
+
+> **Status (30 December 2026): early prototype.** The finder described below runs as a private prototype, and its code is not in this repo yet. What you will find here today: the project rules, the data format and the [Thai sign-up page](https://wu029151275-star.github.io/found-mall/) for the first photo task.
 
 ---
 
 ## The story
 
-On 30 December 2026, the founder was in centralwOrld, Bangkok — one of the largest malls in Asia — looking for Birkenstock. The mall directory said "1F, Eden Zone". Staff didn't know where it was. Indoor GPS doesn't work. Unit numbers like "E102" are printed nowhere on the actual storefronts. Forty minutes of walking in circles.
+On 30 December 2026, the founder was in centralwOrld, Bangkok — one of the largest malls in Asia — looking for Birkenstock. The mall directory said "1F, Eden Zone". Staff in other shops didn't know, and pointed the wrong way. Indoor GPS doesn't work. Unit numbers like "E102" are printed nowhere on the actual storefronts. It took almost an hour of walking in circles to find the store.
 
 Every mega mall in the world has this problem. Official directories list stores but can't tell you how to walk there. Google Maps stops at the door.
 
@@ -16,11 +18,13 @@ Every mega mall in the world has this problem. Official directories list stores 
 2. **Follow landmark directions**: "Pass CALVIN KLEIN, keep straight ~20 m → turn right at MLB → straight ~200 m → you're there." Each step shows the storefront photo you'll see.
 3. **Escalators are landmarks too.** Malls have a dozen escalators; "go to 2F" is useless. Found anchors every floor change: "Take the escalator next to DIVANA GLOBAL up to 2F — you come out facing LET'S RELAX."
 
-No app download. Open the page, search the store, walk.
+No app to download: the finder is a web page. Search the store, then walk.
 
 ## First mall: centralwOrld, Bangkok
 
-- 789 stores, 11 floors, 9 zones, 1,084 units — seeded from the mall's official directory
+What the prototype covers:
+
+- 789 stores, 11 floors (B2, B1 and 1–9), 9 zones, 1,084 units — seeded from the mall's [official directory](https://www.centralworld.co.th/en/directory)
 - 18 interface languages (auto-detected, remembered)
 - Photo recognition of storefront signs, matched back to the directory
 - Landmark route cards with storefront photos and turn icons
@@ -30,7 +34,7 @@ No app download. Open the page, search the store, walk.
 
 ## How the money works
 
-Maps rot. Stores move, close, rebrand. The only way this stays accurate is paying people on the ground to photograph and verify — so Found runs on a public donation fund.
+Maps rot. Stores move, close, rebrand. The only way this stays accurate is paying people on the ground to photograph and verify — so Found runs on a project fund that anyone can donate to and anyone can check.
 
 **Seed fund: 1,000 USDT**, donated by the founder (Nate Ho) on 30 December 2026.
 
@@ -76,7 +80,9 @@ Donations are donations. **We do not promise profit sharing, returns, or revenue
 
 ### 📸 Photograph stores, earn USDT
 
-Walk a mall, photograph storefronts (sign clearly visible), get paid from the photo fund. **First task bundle (centralwOrld, Bangkok): 15 USDT per floor** (floors 1–7, one person per floor, first come first served), **or 120 USDT if one person photographs all seven floors** (105 + 15 bonus). Escalator anchors (the skeleton of navigation) are part of each floor bundle. Anti-spam rules: duplicates of the same store don't pay, the sign must be readable, and the location must match the directory. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Walk a mall, photograph storefronts, get paid from the project fund. **First task bundle (centralwOrld, Bangkok): 15 USDT per floor** (floors 1–7, one person per floor, first come first served), **or 120 USDT if one person photographs all seven floors** (105 + 15 bonus). Escalators and elevators (the skeleton of navigation) are part of each floor bundle.
+
+**Sign up by private message only:** Instagram [@foundmall.th](https://www.instagram.com/foundmall.th), or a direct message to the TikTok account that posted the recruiting video. Please don't post your wallet address or contact details in Issues. The full steps and photo rules are on the [Thai page](https://wu029151275-star.github.io/found-mall/) and in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### 🏬 Add a new mall, earn 5 USDT
 
@@ -109,7 +115,9 @@ Unit numbers exist in the data (from official directories) but are **never shown
 
 ## What's open source, what's not
 
-Open source (AGPL-3.0): the finder interface, data format, leaderboard logic, this repo.
+In this repo now (AGPL-3.0): the project rules, the data format and the Thai sign-up page.
+
+Planned for this repo under the same licence, not published yet: the finder interface and the leaderboard logic.
 
 Not in this repo: the fund wallet keys (obviously), merchant admin backend, the production photo database, real donation records beyond what's on-chain.
 
@@ -119,11 +127,11 @@ This is the WordPress model: open code builds trust and lets anyone add their ci
 
 - **Money lives on-chain**, in a multisig wallet. It is never on a server. If our database were hacked and edited, the chain exposes the discrepancy.
 - **Store data and photos** live in cloud storage with versioning and backups.
-- **User data is minimized**: wallet address, display name, photos. No passwords, no ID numbers, no card numbers (card payments go through Stripe).
+- **User data is minimized**: wallet address, display name, photos. No passwords, no ID numbers, no card numbers (card payments, once added, will go through Stripe). Sign-ups happen in private Instagram or TikTok messages, not in public Issues or comments.
 
 ## Roadmap
 
-1. ✅ centralwOrld prototype, seed fund live on-chain
+1. ✅ centralwOrld prototype (private for now), seed fund live on-chain
 2. Photo task system + contributor payouts
 3. New-mall bounty claims
 4. Card donations
@@ -135,11 +143,13 @@ AGPL-3.0. See [LICENSE](LICENSE). If you run a modified version as a network ser
 
 ## 🇹🇭 สมัครถ่ายรูป (สำหรับนักศึกษาในกรุงเทพฯ)
 
-1. เปิดแท็บ **Issues** ด้านบน → **New issue** → เลือก **"📸 Photo task claim"**
-2. กรอกชื่อ ชั้นที่ต้องการ (1–7 หรือ ALL) กระเป๋า BSC และ LINE/IG
-3. ชั้นละ 1 คน มาก่อนได้ก่อน (สูงสุด 7 คน หรือ 1 คนเหมา 7 ชั้นรับ 120 USDT)
-4. ถ่ายหน้าร้านทุกร้านในชั้นนั้น: ป้ายร้านชัดเต็มใบ + ร้านข้างเคียงในเฟรมเดียวกัน + ลิฟต์/บันไดเลื่อนพร้อมป้ายหมายเลข + ห้องน้ำ
-5. อัปโหลดรูปต้นฉบับ (ไฟล์จากมือถือโดยตรง) ขึ้น Google Drive แล้ววางลิงก์ในคอมเมนต์ของ Issue ของคุณ
-6. ตรวจสอบผ่าน (ครอบคลุมร้านในชั้นอย่างน้อย 80%) โอน USDT จากกองทุนสาธารณะเข้ากระเป๋าของคุณ ตรวจสอบได้บน BscScan
+รายละเอียดทั้งหมดอยู่ที่หน้านี้: **[wu029151275-star.github.io/found-mall](https://wu029151275-star.github.io/found-mall/)**
 
-ติดต่อ: Instagram [@foundmall.th](https://www.instagram.com/foundmall.th)
+1. ทัก Instagram [@foundmall.th](https://www.instagram.com/foundmall.th) หรือทักแชต TikTok ของบัญชีที่โพสต์วิดีโอรับสมัคร พิมพ์ว่า "สมัครถ่ายรูป ชั้น 3" (ใส่ชั้นที่ต้องการ 1–7) หรือ "สมัครถ่ายรูป ครบ 7 ชั้น"
+2. รอเรายืนยันสิทธิ์ก่อน แล้วค่อยเริ่มถ่าย (รับชั้นละ 1 คน มาก่อนได้ก่อน)
+3. อัปโหลดรูปต้นฉบับขึ้น Google Drive แล้วส่งลิงก์มาในแชตเดิม
+4. ตรวจผ่านแล้ว ส่งที่อยู่กระเป๋า USDT เครือข่าย BSC (BEP20) มาในแชตเดิม แล้วเราจะโอนเงินจากกองทุนของโปรเจกต์ให้ ตรวจสอบได้บน BscScan
+
+ครบ 1 ชั้น = 15 USDT ครบทั้ง 7 ชั้น = 120 USDT
+
+**สมัครทางแชตส่วนตัวใน IG หรือ TikTok เท่านั้น อย่าโพสต์ที่อยู่กระเป๋าหรือข้อมูลติดต่อใน Issues หรือในคอมเมนต์**
