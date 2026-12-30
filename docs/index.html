@@ -25,10 +25,15 @@ a{color:#7cc7ff}
 li{margin:8px 0}
 .muted{color:#aaa;font-size:14px}
 .warn{border-left:4px solid #ffd400;padding-left:12px;margin:16px 0 0}
-.sign{background:#000;border:3px solid #2ecc71;border-radius:12px;padding:26px 10px;text-align:center;font-size:28px;font-weight:800}
-.sign div{font-size:14px;font-weight:400;color:#2ecc71}
+.card img{display:block;width:100%;height:auto;border-radius:12px;box-sizing:border-box}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pair img{border:3px solid #2ecc71}
+.pair .no img{border-color:#ff5c5c}
+.pair span{display:block;margin-top:4px;font-weight:700;font-size:15px}
+.bad{color:#ff8080}
+.names{margin-top:6px}
 .row{display:flex;gap:6px}
-.row div{flex:1;background:#222;border:3px solid #2ecc71;border-radius:12px;padding:20px 4px;text-align:center;font-weight:800;font-size:13px}
+.row div{background:#222;border:3px solid #2ecc71;border-radius:12px;padding:6px 2px;text-align:center;font-weight:800;font-size:13px}
 .row .me{background:#000;border-color:#ffd400}
 .ok{color:#2ecc71}
 .mall{background:#111;border-radius:12px;padding:12px 14px;margin:10px 0}
@@ -94,10 +99,15 @@ li{margin:8px 0}
 
 <div class="card"><div class="big">📷 ตัวอย่างรูปที่ถูกต้อง</div>
 <p><b>รูปที่ 1 ป้ายร้าน:</b> ยืนตรงหน้าร้าน ถ่ายให้เห็นป้ายชื่อร้านเต็มป้าย ตัวหนังสือชัด ไม่เอียง ไม่ถูกตัดขอบ</p>
-<div class="sign">BIRKENSTOCK<div>✅ ป้ายครบ ชัด ตรง</div></div>
+<div class="pair">
+<div><img src="img/sign-ok.jpg" width="526" height="535" loading="lazy" alt="หน้าร้าน Scintilla เห็นป้ายชื่อร้านเต็มป้าย"><span class="ok">✅ ป้ายครบ ชัด ตรง</span></div>
+<div class="no"><img src="img/sign-cut.jpg" width="720" height="732" loading="lazy" alt="ป้ายร้านที่ถูกขอบรูปตัด อ่านได้แค่ Van Cle"><span class="bad">❌ ป้ายโดนตัด</span></div>
+</div>
 <p><b>รูปที่ 2 ตำแหน่งร้าน:</b> ถอยหลัง 2–3 ก้าว ถ่ายให้เห็นร้านนี้กับร้านข้างๆ ในเฟรมเดียวกัน จะได้รู้ว่าร้านนี้อยู่ข้างร้านอะไร</p>
-<div class="row"><div>ร้านข้างซ้าย</div><div class="me">BIRKEN&shy;STOCK</div><div>ร้านข้างขวา</div></div>
+<img src="img/place-ok.jpg" width="1200" height="570" loading="lazy" alt="ร้าน Scintilla อยู่ตรงกลาง ซ้ายคือ Van Cleef &amp; Arpels ขวาคือ Piaget">
+<div class="row names"><div style="flex:46">ร้านข้างซ้าย</div><div class="me" style="flex:33">ร้านนี้</div><div style="flex:21">ร้านข้างขวา</div></div>
 <p class="ok">✅ เห็นร้านข้างๆ ทั้งสองฝั่ง</p>
+<p class="muted">รูปตัวอย่างถ่ายจริงที่ Siam Paragon ชั้น M เราเบลอหน้าคนไว้ คุณส่งรูปต้นฉบับ ไม่ต้องเบลอเอง</p>
 <p><b>ลิฟต์และบันไดเลื่อน:</b> รูปหน้าประตู 1 รูป แล้วหมุนตัวถ่ายอีก 4 ทิศ</p>
 <div class="lift">🛗 ลิฟต์ หมายเลข 3</div>
 <div class="turn"><div>ข้างหน้า</div><div>ขวา</div><div>ข้างหลัง</div><div>ซ้าย</div></div>
