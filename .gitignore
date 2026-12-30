@@ -1,0 +1,21 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+coverage/
+tmp/
+# contributor photo submissions awaiting verification (production storage is elsewhere)
+submissions/
+# never commit keys or wallet material
+*.key
+*.pem
+seed*.txt
+mnemonic*.txt
