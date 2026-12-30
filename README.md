@@ -80,11 +80,17 @@ Donations are donations. **We do not promise profit sharing, returns, or revenue
 
 ### 📸 Photograph stores (paid)
 
-Walk a mall, photograph storefronts, get paid from the project fund. **Open in Bangkok: centralwOrld (floors 1–7) and Siam Paragon (floors G, M, 1–5). About 500 baht per floor** (one person per floor, first come first served), **or about 4,000 baht if one person photographs all seven floors of the same mall.**
+Walk a mall, photograph storefronts, get paid from the project fund. **Open in Bangkok: centralwOrld (floors 1–7) and Siam Paragon (floors G, M, 1–5). About 10 baht (0.3 USDT) for each store that passes:**
 
-**We pay in USDT, not in baht:** 15 USDT per floor, or 120 USDT for all seven (105 + 15 bonus). The USDT amounts are fixed; the baht figures use 1 USDT ≈ 34 baht (30 December 2026). You need a wallet that can receive USDT on BSC (BEP20).
+- **10 stores close together:** about 100 baht (3 USDT). We pick the stores.
+- **One full floor:** per store, at least about 500 baht (15 USDT).
+- **All seven floors of the same mall:** per store, at least about 4,000 baht (120 USDT).
 
-Escalators, elevators (the skeleton of navigation) and toilets are part of each floor bundle.
+Each store is paid to one person only, first come first served.
+
+**We pay in USDT, not in baht.** The USDT amounts are fixed; the baht figures use 1 USDT ≈ 34 baht (30 December 2026). You need a wallet that can receive USDT on BSC (BEP20).
+
+Escalators, elevators (the skeleton of navigation) and toilets are part of each full floor.
 
 **Sign up with the [form](https://form.typeform.com/to/FgD2uLU0).** Photos go into a Google Drive folder that we open for you, not into a chat. Please don't post your wallet address or contact details in Issues. The full steps and photo rules are on the [Thai page](https://wu029151275-star.github.io/found-mall/) and in [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -151,13 +157,17 @@ AGPL-3.0. See [LICENSE](LICENSE). If you run a modified version as a network ser
 
 เลือกได้ 2 ห้าง: centralwOrld (ชั้น 1–7) และ Siam Paragon (ชั้น G, M, 1–5) ค่าตอบแทนเท่ากัน
 
-1. กรอก[แบบฟอร์ม](https://form.typeform.com/to/FgD2uLU0) เลือกห้างและชั้นที่อยากถ่าย ต้องมี Gmail
-2. รออีเมลยืนยันก่อน แล้วค่อยเริ่มถ่าย ในอีเมลมีลิงก์โฟลเดอร์ Google Drive ส่วนตัวของคุณ (รับชั้นละ 1 คน มาก่อนได้ก่อน)
+1. กรอก[แบบฟอร์ม](https://form.typeform.com/to/FgD2uLU0) เลือกห้าง แล้วเลือก 10 ร้าน ทั้งชั้น หรือครบ 7 ชั้น ต้องมี Gmail
+2. รออีเมลยืนยันก่อน แล้วค่อยเริ่มถ่าย ในอีเมลมีลิงก์โฟลเดอร์ Google Drive ส่วนตัวของคุณ ถ้าเลือก 10 ร้าน จะมีรายชื่อร้านด้วย (ร้านเดียวกันจ่ายให้คนเดียว มาก่อนได้ก่อน)
 3. ถ่ายรูปและอัปโหลดเข้าโฟลเดอร์นั้นภายใน 7 วัน คนสมัครคนอื่นไม่เห็นรูปของคุณ
 4. เราตรวจรูป ถ้ายังไม่ครบ เราจะส่งรายชื่อร้านที่ขาดไปทางอีเมล
 5. ตรวจผ่านแล้ว เราจะอีเมลขอที่อยู่กระเป๋า USDT เครือข่าย BSC (BEP20) แล้วโอนเงินให้
 
-ถ่ายครบ 1 ชั้น = ประมาณ 500 บาท (รับเป็น 15 USDT) ถ่ายครบทั้ง 7 ชั้นของห้างเดียวกัน = ประมาณ 4,000 บาท (รับเป็น 120 USDT)
+คิดตามจำนวนร้านที่ผ่าน ร้านละประมาณ 10 บาท (รับเป็น 0.3 USDT)
+
+- 10 ร้าน = ประมาณ 100 บาท (3 USDT)
+- ทั้งชั้น = ขั้นต่ำประมาณ 500 บาท (15 USDT)
+- ครบ 7 ชั้นของห้างเดียวกัน = ขั้นต่ำประมาณ 4,000 บาท (120 USDT)
 
 **เราจ่ายเป็น USDT เท่านั้น ไม่ใช่เงินบาทเข้าบัญชีธนาคาร** ต้องมีกระเป๋าที่รับ USDT บนเครือข่าย BSC (BEP20) ได้
 

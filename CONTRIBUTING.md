@@ -13,14 +13,24 @@ The project fund pays contributors in USDT (BSC) for verified storefront photos.
 | centralwOrld | 1, 2, 3, 4, 5, 6, 7 |
 | Siam Paragon | G, M, 1, 2, 3, 4, 5 |
 
-The reward is the same for both malls: about 500 baht for one full floor, or about 4,000 baht if one person photographs all seven floors of the same mall. One person per floor, first come first served.
+We pay for each store that passes, at the same rate in both malls: **about 10 baht (0.3 USDT) per store.** Choose one:
 
-**We pay in USDT, not in baht:** 15 USDT for one floor, 120 USDT for seven. The USDT amounts are fixed; the baht figures use 1 USDT ≈ 34 baht (30 December 2026) and move with the rate. You need a wallet that can receive USDT on BSC (BEP20). We don't pay to bank accounts or PromptPay.
+| Task | Stores | Reward |
+|---|---|---|
+| 10 stores | 10 stores close together. We pick them. About 20 photos | About 100 baht (3 USDT), paid once all 10 pass |
+| One full floor | Every store on the floor, plus the floor map, elevators, escalators and toilets | Per store, at least about 500 baht (15 USDT) |
+| All seven floors of the same mall | The same, on every floor | All the floor rewards added up, at least about 4,000 baht (120 USDT) |
+
+Example: a full floor with 120 stores passed pays 36 USDT (about 1,200 baht). A small floor with 40 stores passed still pays the 15 USDT minimum.
+
+Each store is paid to one person only, first come first served. If a store or floor is already taken, we tell you by email what is still free.
+
+**We pay in USDT, not in baht.** The USDT amounts are fixed; the baht figures use 1 USDT ≈ 34 baht (30 December 2026) and move with the rate. You need a wallet that can receive USDT on BSC (BEP20). We don't pay to bank accounts or PromptPay.
 
 **How to sign up and get paid:**
 
-1. Fill in the [sign-up form](https://form.typeform.com/to/FgD2uLU0): mall, floor, name, age and Gmail.
-2. Wait for our confirmation email, then start shooting. The email has a link to a Google Drive folder that is only for you and us.
+1. Fill in the [sign-up form](https://form.typeform.com/to/FgD2uLU0): mall, task (10 stores, a floor or all seven floors), name, age and Gmail.
+2. Wait for our confirmation email, then start shooting. The email has a link to a Google Drive folder that is only for you and us, and your store list if you chose 10 stores.
 3. Upload the original photos to that folder within 7 days. You can upload in several goes. Other contributors can't see your folder.
 4. We check the photos and email you a list of what is missing, if anything.
 5. Once the photos pass, we email you to ask for your USDT wallet address on BSC (BEP20). We pay from the project fund, and every payout is public on-chain.
@@ -29,7 +39,9 @@ Questions: Instagram [@foundmall.th](https://www.instagram.com/foundmall.th) or 
 
 Never post your wallet address or contact details in a public Issue or comment, on GitHub or under a video. We never ask for a password or a seed phrase, and you never pay anything first.
 
-**What to photograph on a floor:**
+**What to photograph for 10 stores:** two photos of each store on the list we send you, the same two as below. No floor map, elevators, escalators or toilets.
+
+**What to photograph on a full floor:**
 
 - The floor map first: the whole board, with the text readable. If the board is large, use two photos. If the floor has no map, take the floor sign instead.
 - Every storefront, two photos each: the whole sign, front-on and readable; and the store together with its neighbours in the same frame.
@@ -43,6 +55,15 @@ The list of stores on each floor is in the official directories: [centralwOrld](
 
 If staff or security ask you to stop, stop and tell us.
 
+**How we count stores:**
+
+- One store means two photos, and both pass.
+- The same store on the same floor counts once, even if it has several doors or fronts.
+- Booths and kiosks count only if they are in the mall's directory. Pop-ups, department store counters, vending machines and ATMs don't count.
+- A store that is missing from the directory counts only for people doing a full floor, and only if it is a permanent store with its own sign.
+- A closed store counts if its sign is still up. If the sign is gone, send one photo to tell us. It doesn't count, and if you are doing 10 stores we give you another one.
+- If you are doing 10 stores, only the stores on your list count. To do more, ask us for another list by email.
+
 **Photos that don't count:**
 
 - The sign is blurred or unreadable
@@ -51,9 +72,9 @@ If staff or security ask you to stop, stop and tell us.
 - Someone is blocking the storefront
 - Images from the internet, other people's photos, or AI images
 - The same store or the same photo sent again
-- The photo doesn't match the floor you signed up for
+- The photo doesn't match your floor or your store list
 
-**To pass:** at least 80% of the stores on the floor, plus every elevator, escalator and toilet, with photos as clear as the examples on the [Thai page](https://wu029151275-star.github.io/found-mall/). If stores are missing, you can go back and add them. You are not disqualified right away.
+**To pass:** for 10 stores, all 10. For a full floor, at least 80% of the stores on the floor, plus every elevator, escalator and toilet, with photos as clear as the examples on the [Thai page](https://wu029151275-star.github.io/found-mall/). If stores are missing, you can go back and add them. You are not disqualified right away.
 
 **Earnings leaderboard:** to appear with your name and photo, sign a message with your wallet to prove the address is yours. It is optional.
 
