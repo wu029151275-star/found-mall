@@ -132,3 +132,14 @@ This is the WordPress model: open code builds trust and lets anyone add their ci
 ## License
 
 AGPL-3.0. See [LICENSE](LICENSE). If you run a modified version as a network service, you must share your changes. That's deliberate: forks are welcome, closed clones harvesting the community's photos are not.
+
+## 🇹🇭 สมัครถ่ายรูป (สำหรับนักศึกษาในกรุงเทพฯ)
+
+1. เปิดแท็บ **Issues** ด้านบน → **New issue** → เลือก **"📸 Photo task claim"**
+2. กรอกชื่อ ชั้นที่ต้องการ (1–7 หรือ ALL) กระเป๋า BSC และ LINE/IG
+3. ชั้นละ 1 คน มาก่อนได้ก่อน (สูงสุด 7 คน หรือ 1 คนเหมา 7 ชั้นรับ 120 USDT)
+4. ถ่ายหน้าร้านทุกร้านในชั้นนั้น: ป้ายร้านชัดเต็มใบ + ร้านข้างเคียงในเฟรมเดียวกัน + ลิฟต์/บันไดเลื่อนพร้อมป้ายหมายเลข + ห้องน้ำ
+5. อัปโหลดรูปต้นฉบับ (ไฟล์จากมือถือโดยตรง) ขึ้น Google Drive แล้ววางลิงก์ในคอมเมนต์ของ Issue ของคุณ
+6. ตรวจสอบผ่าน (ครอบคลุมร้านในชั้นอย่างน้อย 80%) โอน USDT จากกองทุนสาธารณะเข้ากระเป๋าของคุณ ตรวจสอบได้บน BscScan
+
+ติดต่อ: Instagram [@foundmall.th](https://www.instagram.com/foundmall.th)
