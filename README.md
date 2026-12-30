@@ -141,7 +141,7 @@ This is the WordPress model: open code builds trust and lets anyone add their ci
 
 AGPL-3.0. See [LICENSE](LICENSE). If you run a modified version as a network service, you must share your changes. That's deliberate: forks are welcome, closed clones harvesting the community's photos are not.
 
-## 🇹🇭 สมัครถ่ายรูป (สำหรับนักศึกษาในกรุงเทพฯ)
+## 🇹🇭 สมัครถ่ายรูป (สำหรับทุกคนในกรุงเทพฯ)
 
 รายละเอียดทั้งหมดอยู่ที่หน้านี้: **[wu029151275-star.github.io/found-mall](https://wu029151275-star.github.io/found-mall/)**
 
