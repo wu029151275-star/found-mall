@@ -1,8 +1,5 @@
 blank_issues_enabled: true
 contact_links:
-  - name: "📸 สมัครถ่ายรูปทาง IG / Photo task sign-up (Instagram)"
-    url: https://www.instagram.com/foundmall.th
-    about: "ทักแชต IG @foundmall.th อย่าโพสต์ที่อยู่กระเป๋าหรือข้อมูลติดต่อที่นี่ / Sign up by private message. Never post your wallet or contact details here."
-  - name: "📸 สมัครถ่ายรูปทาง TikTok / Photo task sign-up (TikTok)"
-    url: https://www.tiktok.com/@natehohoho3
-    about: "ทักแชต TikTok @natehohoho3 อย่าโพสต์ที่อยู่กระเป๋าหรือข้อมูลติดต่อที่นี่ / Sign up by private message. Never post your wallet or contact details here."
+  - name: "📸 สมัครถ่ายรูป / Photo task sign-up"
+    url: https://form.typeform.com/to/FgD2uLU0
+    about: "กรอกแบบฟอร์ม อย่าโพสต์ที่อยู่กระเป๋าหรือข้อมูลติดต่อที่นี่ / Fill in the form. Never post your wallet or contact details here."

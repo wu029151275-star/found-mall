@@ -83,8 +83,8 @@ Field rules:
 The rules for photographers are in [CONTRIBUTING.md](../CONTRIBUTING.md#1-photograph-stores-paid). In short:
 
 - Two photos per store: the whole sign, front-on and readable; and the store with its neighbours in the same frame.
-- Escalators and elevators with their number sign and the store beside them, toilets, and the floor sign.
-- Original phone files (JPEG or HEIC, long edge ≥ 1200 px), no editing, no screenshots.
+- Every escalator and elevator: the door or entrance with its number, plus four photos turning around from the same spot. Every toilet, from the corridor outside. The floor sign.
+- Original phone files (JPEG or HEIC, long edge ≥ 1200 px, 10 MB or less), no editing, no screenshots.
 - Contributor must own the photo. Google Maps / Street View images and other people's photos are **not accepted** — licensing and caching terms prohibit building a database from them. The whole point of the photo fund is buying clean rights.
 
 ## Anti-spam rules

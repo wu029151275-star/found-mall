@@ -80,9 +80,9 @@ Donations are donations. **We do not promise profit sharing, returns, or revenue
 
 ### 📸 Photograph stores, earn USDT
 
-Walk a mall, photograph storefronts, get paid from the project fund. **First task bundle (centralwOrld, Bangkok): 15 USDT per floor** (floors 1–7, one person per floor, first come first served), **or 120 USDT if one person photographs all seven floors** (105 + 15 bonus). Escalators and elevators (the skeleton of navigation) are part of each floor bundle.
+Walk a mall, photograph storefronts, get paid from the project fund. **Open in Bangkok: centralwOrld (floors 1–7) and Siam Paragon (floors G, M, 1–5). 15 USDT per floor** (one person per floor, first come first served), **or 120 USDT if one person photographs all seven floors of the same mall** (105 + 15 bonus). Escalators, elevators (the skeleton of navigation) and toilets are part of each floor bundle.
 
-**Sign up by private message only:** Instagram [@foundmall.th](https://www.instagram.com/foundmall.th), or TikTok [@natehohoho3](https://www.tiktok.com/@natehohoho3). Please don't post your wallet address or contact details in Issues. The full steps and photo rules are on the [Thai page](https://wu029151275-star.github.io/found-mall/) and in [CONTRIBUTING.md](CONTRIBUTING.md).
+**Sign up with the [form](https://form.typeform.com/to/FgD2uLU0).** Photos go into a Google Drive folder that we open for you, not into a chat. Please don't post your wallet address or contact details in Issues. The full steps and photo rules are on the [Thai page](https://wu029151275-star.github.io/found-mall/) and in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### 🏬 Add a new mall, earn 5 USDT
 
@@ -127,7 +127,7 @@ This is the WordPress model: open code builds trust and lets anyone add their ci
 
 - **Money lives on-chain**, in a multisig wallet. It is never on a server. If our database were hacked and edited, the chain exposes the discrepancy.
 - **Store data and photos** live in cloud storage with versioning and backups.
-- **User data is minimized**: wallet address, display name, photos. No passwords, no ID numbers, no card numbers (card payments, once added, will go through Stripe). Sign-ups happen in private Instagram or TikTok messages, not in public Issues or comments.
+- **User data is minimized**: wallet address, display name, photos. No passwords, no ID numbers, no card numbers (card payments, once added, will go through Stripe). The sign-up form asks for name, age and Gmail only. Nothing is collected in public Issues or comments.
 
 ## Roadmap
 

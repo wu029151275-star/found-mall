@@ -6,27 +6,40 @@ There are four ways to contribute. Two of them pay.
 
 The project fund pays contributors in USDT (BSC) for verified storefront photos.
 
-**Open task: centralwOrld, Bangkok, floors 1–7.** 15 USDT for one full floor, or 120 USDT if one person photographs all seven. One person per floor, first come first served.
+**Open tasks, Bangkok:**
+
+| Mall | Floors |
+|---|---|
+| centralwOrld | 1, 2, 3, 4, 5, 6, 7 |
+| Siam Paragon | G, M, 1, 2, 3, 4, 5 |
+
+The reward is the same for both malls: 15 USDT for one full floor, or 120 USDT if one person photographs all seven floors of the same mall. One person per floor, first come first served.
 
 **How to sign up and get paid:**
 
-1. Send a private message on Instagram to [@foundmall.th](https://www.instagram.com/foundmall.th), or on TikTok to [@natehohoho3](https://www.tiktok.com/@natehohoho3), with the floor you want, or say you want all seven.
-2. Wait for us to confirm your floor, then start shooting.
-3. Upload the original photos to Google Drive, let anyone with the link view them, and send the link in the same chat.
-4. We check the photos and tell you which stores are missing, if any.
-5. Once the photos pass, send your USDT wallet address on BSC (BEP20) in the same chat. We pay from the project fund, and every payout is public on-chain.
+1. Fill in the [sign-up form](https://form.typeform.com/to/FgD2uLU0): mall, floor, name, age and Gmail.
+2. Wait for our confirmation email, then start shooting. The email has a link to a Google Drive folder that is only for you and us.
+3. Upload the original photos to that folder within 7 days. You can upload in several goes. Other contributors can't see your folder.
+4. We check the photos and email you a list of what is missing, if anything.
+5. Once the photos pass, we email you to ask for your USDT wallet address on BSC (BEP20). We pay from the project fund, and every payout is public on-chain.
+
+Questions: Instagram [@foundmall.th](https://www.instagram.com/foundmall.th) or TikTok [@natehohoho3](https://www.tiktok.com/@natehohoho3). Please don't send photos by chat.
 
 Never post your wallet address or contact details in a public Issue or comment, on GitHub or under a video. We never ask for a password or a seed phrase, and you never pay anything first.
 
 **What to photograph on a floor:**
 
 - Every storefront, two photos each: the whole sign, front-on and readable; and the store together with its neighbours in the same frame.
-- Escalators and elevators, with the number sign and the store beside them. They are the skeleton of every cross-floor route.
-- Toilets, with the door and the store beside it.
-- The floor sign.
-- Use the original files from your phone, with no editing.
+- Every elevator and escalator, five photos each: the door or entrance with its number, then four photos from the same spot, one for each quarter turn, so the signs of the stores around it are readable. If it has no number, show the store right beside it. They are the skeleton of every cross-floor route.
+- Every toilet, from the corridor outside, with the toilet sign and the stores beside it. Never inside, and never with people going in or out.
+- The floor sign, one photo.
+- Use the original files from your phone, with no editing and no RAW or high-resolution mode. Each photo must be 10 MB or less.
 
-The list of stores on each floor is in the mall's [official directory](https://www.centralworld.co.th/en/directory).
+At Siam Paragon, photograph only stores with their own storefront. Counters inside the department store are not part of the task.
+
+The list of stores on each floor is in the official directories: [centralwOrld](https://www.centralworld.co.th/en/directory) and [Siam Paragon](https://www.siamparagon.co.th/directory).
+
+If staff or security ask you to stop, stop and tell us.
 
 **Photos that don't count:**
 
@@ -38,7 +51,7 @@ The list of stores on each floor is in the mall's [official directory](https://w
 - The same store or the same photo sent again
 - The photo doesn't match the floor you signed up for
 
-**To pass:** at least 80% of the stores on the floor, with photos as clear as the examples on the [Thai page](https://wu029151275-star.github.io/found-mall/). If stores are missing, you can go back and add them. You are not disqualified right away.
+**To pass:** at least 80% of the stores on the floor, plus every elevator, escalator and toilet, with photos as clear as the examples on the [Thai page](https://wu029151275-star.github.io/found-mall/). If stores are missing, you can go back and add them. You are not disqualified right away.
 
 **Earnings leaderboard:** to appear with your name and photo, sign a message with your wallet to prove the address is yours. It is optional.
 
