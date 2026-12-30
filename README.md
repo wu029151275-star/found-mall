@@ -1,6 +1,6 @@
 # Found — Find Any Store in a Mega Mall
 
-**在大型商場找不到店？拍照認店面，跟著地標走。** Found 是一個開源專案：你拍下眼前任何一家店的招牌，系統判斷你在哪裡，再用「看到 X 店右轉、直走約 200 米」這種地標路線帶你到目的地。不靠室內 GPS，不用下載 App。第一個商場是曼谷 centralwOrld（789 家店）。維護地圖的人拍照賺 USDT，專案基金由創辦人先放入 1,000 USDT，也接受公開捐款，錢放在鏈上多簽錢包，任何人可查。
+**在大型商場找不到店？拍照認店面，跟著地標走。** Found 是一個開源專案：你拍下眼前任何一家店的招牌，系統判斷你在哪裡，再用「看到 X 店右轉、直走約 200 米」這種地標路線帶你到目的地。不靠室內 GPS，不用下載 App。第一個商場是曼谷 centralwOrld（789 家店）。拍照核對店面的人有酬勞（以 USDT 支付），專案基金由創辦人先放入 1,000 USDT，也接受公開捐款，錢放在鏈上多簽錢包，任何人可查。
 
 > **Status (30 December 2026): early prototype.** The finder described below runs as a private prototype, and its code is not in this repo yet. What you will find here today: the project rules, the data format and the [Thai sign-up page](https://wu029151275-star.github.io/found-mall/) for the first photo task.
 
@@ -78,9 +78,13 @@ Donations are donations. **We do not promise profit sharing, returns, or revenue
 
 ## How to participate
 
-### 📸 Photograph stores, earn USDT
+### 📸 Photograph stores (paid)
 
-Walk a mall, photograph storefronts, get paid from the project fund. **Open in Bangkok: centralwOrld (floors 1–7) and Siam Paragon (floors G, M, 1–5). 15 USDT per floor** (one person per floor, first come first served), **or 120 USDT if one person photographs all seven floors of the same mall** (105 + 15 bonus). Escalators, elevators (the skeleton of navigation) and toilets are part of each floor bundle.
+Walk a mall, photograph storefronts, get paid from the project fund. **Open in Bangkok: centralwOrld (floors 1–7) and Siam Paragon (floors G, M, 1–5). About 500 baht per floor** (one person per floor, first come first served), **or about 4,000 baht if one person photographs all seven floors of the same mall.**
+
+**We pay in USDT, not in baht:** 15 USDT per floor, or 120 USDT for all seven (105 + 15 bonus). The USDT amounts are fixed; the baht figures use 1 USDT ≈ 34 baht (30 December 2026). You need a wallet that can receive USDT on BSC (BEP20).
+
+Escalators, elevators (the skeleton of navigation) and toilets are part of each floor bundle.
 
 **Sign up with the [form](https://form.typeform.com/to/FgD2uLU0).** Photos go into a Google Drive folder that we open for you, not into a chat. Please don't post your wallet address or contact details in Issues. The full steps and photo rules are on the [Thai page](https://wu029151275-star.github.io/found-mall/) and in [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -153,6 +157,8 @@ AGPL-3.0. See [LICENSE](LICENSE). If you run a modified version as a network ser
 4. เราตรวจรูป ถ้ายังไม่ครบ เราจะส่งรายชื่อร้านที่ขาดไปทางอีเมล
 5. ตรวจผ่านแล้ว เราจะอีเมลขอที่อยู่กระเป๋า USDT เครือข่าย BSC (BEP20) แล้วโอนเงินให้
 
-ถ่ายครบ 1 ชั้น = 15 USDT ถ่ายครบทั้ง 7 ชั้นของห้างเดียวกัน = 120 USDT
+ถ่ายครบ 1 ชั้น = ประมาณ 500 บาท (รับเป็น 15 USDT) ถ่ายครบทั้ง 7 ชั้นของห้างเดียวกัน = ประมาณ 4,000 บาท (รับเป็น 120 USDT)
+
+**เราจ่ายเป็น USDT เท่านั้น ไม่ใช่เงินบาทเข้าบัญชีธนาคาร** ต้องมีกระเป๋าที่รับ USDT บนเครือข่าย BSC (BEP20) ได้
 
 **ไม่ต้องส่งรูปทางแชต อัปโหลดเข้าโฟลเดอร์อย่างเดียว และอย่าโพสต์ที่อยู่กระเป๋าหรือข้อมูลติดต่อใน Issues หรือในคอมเมนต์**

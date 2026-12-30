@@ -13,7 +13,9 @@ The project fund pays contributors in USDT (BSC) for verified storefront photos.
 | centralwOrld | 1, 2, 3, 4, 5, 6, 7 |
 | Siam Paragon | G, M, 1, 2, 3, 4, 5 |
 
-The reward is the same for both malls: 15 USDT for one full floor, or 120 USDT if one person photographs all seven floors of the same mall. One person per floor, first come first served.
+The reward is the same for both malls: about 500 baht for one full floor, or about 4,000 baht if one person photographs all seven floors of the same mall. One person per floor, first come first served.
+
+**We pay in USDT, not in baht:** 15 USDT for one floor, 120 USDT for seven. The USDT amounts are fixed; the baht figures use 1 USDT ≈ 34 baht (30 December 2026) and move with the rate. You need a wallet that can receive USDT on BSC (BEP20). We don't pay to bank accounts or PromptPay.
 
 **How to sign up and get paid:**
 
@@ -29,15 +31,15 @@ Never post your wallet address or contact details in a public Issue or comment, 
 
 **What to photograph on a floor:**
 
+- The floor map first: the whole board, with the text readable. If the board is large, use two photos. If the floor has no map, take the floor sign instead.
 - Every storefront, two photos each: the whole sign, front-on and readable; and the store together with its neighbours in the same frame.
-- Every elevator and escalator, five photos each: the door or entrance with its number, then four photos from the same spot, one for each quarter turn, so the signs of the stores around it are readable. If it has no number, show the store right beside it. They are the skeleton of every cross-floor route.
+- Every elevator and escalator, five photos each: first the elevator door with its number, or the end of the escalator on your floor with its floor label (such as "M Fl."), then four photos from the same spot, one for each quarter turn, so the signs of the stores around it are readable. If there is no number or label, show the store right beside it. Stand on the floor, not on a moving escalator. They are the skeleton of every cross-floor route.
 - Every toilet, from the corridor outside, with the toilet sign and the stores beside it. Never inside, and never with people going in or out.
-- The floor sign, one photo.
 - Use the original files from your phone, with no editing and no RAW or high-resolution mode. Each photo must be 10 MB or less.
 
 At Siam Paragon, photograph only stores with their own storefront. Counters inside the department store are not part of the task.
 
-The list of stores on each floor is in the official directories: [centralwOrld](https://www.centralworld.co.th/en/directory) and [Siam Paragon](https://www.siamparagon.co.th/directory).
+The list of stores on each floor is in the official directories: [centralwOrld](https://www.centralworld.co.th/en/directory) and [Siam Paragon](https://www.siamparagon.co.th/directory). The lists can miss stores: if a store is open on your floor but not on the list, photograph it too.
 
 If staff or security ask you to stop, stop and tell us.
 
