@@ -76,7 +76,7 @@ Donations are donations. **We do not promise profit sharing, returns, or revenue
 
 ### 📸 Photograph stores, earn USDT
 
-Walk a mall, photograph storefronts (sign clearly visible), get paid from the photo fund. Task bundles pay better than single shots — e.g. one full floor, escalator anchors (the skeleton of navigation, paid at a premium), first photo of a store. Anti-spam rules: duplicates of the same store don't pay, the sign must be readable, and the location must match the directory. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Walk a mall, photograph storefronts (sign clearly visible), get paid from the photo fund. **First task bundle (centralwOrld, Bangkok): 15 USDT per floor** (floors 1–7, one person per floor, first come first served), **or 120 USDT if one person photographs all seven floors** (105 + 15 bonus). Escalator anchors (the skeleton of navigation) are part of each floor bundle. Anti-spam rules: duplicates of the same store don't pay, the sign must be readable, and the location must match the directory. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### 🏬 Add a new mall, earn 5 USDT
 
