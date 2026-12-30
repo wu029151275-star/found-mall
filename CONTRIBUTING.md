@@ -10,7 +10,7 @@ The project fund pays contributors in USDT (BSC) for verified storefront photos.
 
 **How to sign up and get paid:**
 
-1. Send a private message on Instagram to [@foundmall.th](https://www.instagram.com/foundmall.th), or on TikTok to the account that posted the recruiting video, with the floor you want, or say you want all seven.
+1. Send a private message on Instagram to [@foundmall.th](https://www.instagram.com/foundmall.th), or on TikTok to [@natehohoho3](https://www.tiktok.com/@natehohoho3), with the floor you want, or say you want all seven.
 2. Wait for us to confirm your floor, then start shooting.
 3. Upload the original photos to Google Drive, let anyone with the link view them, and send the link in the same chat.
 4. We check the photos and tell you which stores are missing, if any.

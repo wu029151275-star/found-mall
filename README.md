@@ -82,7 +82,7 @@ Donations are donations. **We do not promise profit sharing, returns, or revenue
 
 Walk a mall, photograph storefronts, get paid from the project fund. **First task bundle (centralwOrld, Bangkok): 15 USDT per floor** (floors 1–7, one person per floor, first come first served), **or 120 USDT if one person photographs all seven floors** (105 + 15 bonus). Escalators and elevators (the skeleton of navigation) are part of each floor bundle.
 
-**Sign up by private message only:** Instagram [@foundmall.th](https://www.instagram.com/foundmall.th), or a direct message to the TikTok account that posted the recruiting video. Please don't post your wallet address or contact details in Issues. The full steps and photo rules are on the [Thai page](https://wu029151275-star.github.io/found-mall/) and in [CONTRIBUTING.md](CONTRIBUTING.md).
+**Sign up by private message only:** Instagram [@foundmall.th](https://www.instagram.com/foundmall.th), or TikTok [@natehohoho3](https://www.tiktok.com/@natehohoho3). Please don't post your wallet address or contact details in Issues. The full steps and photo rules are on the [Thai page](https://wu029151275-star.github.io/found-mall/) and in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### 🏬 Add a new mall, earn 5 USDT
 
@@ -145,7 +145,7 @@ AGPL-3.0. See [LICENSE](LICENSE). If you run a modified version as a network ser
 
 รายละเอียดทั้งหมดอยู่ที่หน้านี้: **[wu029151275-star.github.io/found-mall](https://wu029151275-star.github.io/found-mall/)**
 
-1. ทัก Instagram [@foundmall.th](https://www.instagram.com/foundmall.th) หรือทักแชต TikTok ของบัญชีที่โพสต์วิดีโอรับสมัคร พิมพ์ว่า "สมัครถ่ายรูป ชั้น 3" (ใส่ชั้นที่ต้องการ 1–7) หรือ "สมัครถ่ายรูป ครบ 7 ชั้น"
+1. ทัก Instagram [@foundmall.th](https://www.instagram.com/foundmall.th) หรือ TikTok [@natehohoho3](https://www.tiktok.com/@natehohoho3) พิมพ์ว่า "สมัครถ่ายรูป ชั้น 3" (ใส่ชั้นที่ต้องการ 1–7) หรือ "สมัครถ่ายรูป ครบ 7 ชั้น"
 2. รอเรายืนยันสิทธิ์ก่อน แล้วค่อยเริ่มถ่าย (รับชั้นละ 1 คน มาก่อนได้ก่อน)
 3. อัปโหลดรูปต้นฉบับขึ้น Google Drive แล้วส่งลิงก์มาในแชตเดิม
 4. ตรวจผ่านแล้ว ส่งที่อยู่กระเป๋า USDT เครือข่าย BSC (BEP20) มาในแชตเดิม แล้วเราจะโอนเงินจากกองทุนของโปรเจกต์ให้ ตรวจสอบได้บน BscScan
